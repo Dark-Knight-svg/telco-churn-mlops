@@ -31,8 +31,7 @@ jobs:
         run: python -m src.train
 
       - name: Run pytest suite and metric gate
-        run: pytest -v
+        run: python -m pytest -v
 
       - name: Verify Docker image builds cleanly
         run: docker build -t telco-churn-api:ci .
-        
