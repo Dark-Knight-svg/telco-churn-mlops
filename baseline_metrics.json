@@ -1,0 +1,5 @@
+{
+  "min_val_roc_auc": 0.84,
+  "min_val_f1": 0.55,
+  "max_inference_latency_ms": 200.0
+}
