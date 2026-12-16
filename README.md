@@ -16,8 +16,8 @@ Production-style ML service that trains, versions, tests, monitors, and serves a
 * **Drift Monitoring:** `src/monitor.py` compares incoming traffic against the training reference window using Evidently and alerts when drifted features exceed 30%.
 
 ## Live Demo
-* **API Docs (Swagger):** `https://telco-churn-mlops-1.onrender.com/docs`
-* **Health Check:** `https://telco-churn-mlops-1.onrender.com/health`
+* **API Docs (Swagger):** `https://telco-churn-mlops-2.onrender.com/docs`
+* **Health Check:** `https://telco-churn-mlops-2.onrender.com/health`
 *(Hosted on Render's free tier; the first request after 15 minutes of inactivity may take ~30–60 seconds to wake up.)*
 
 ## Run Locally
